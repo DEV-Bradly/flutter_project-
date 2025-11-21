@@ -1,4 +1,4 @@
-![sdg QRcode](https://github.com/user-attachments/assets/97ab47db-9f4c-405a-b283-057a03bf7610)# aqua_flutter
+# aqua_flutter
 🌊 Aqua Aid Guide – Clean Water & Sanitation (SDG 6)
 Aqua Aid Guide is a web-based platform designed to promote awareness, monitor water quality, and support communities in achieving the United Nations Sustainable Development Goal 6 (Clean Water & Sanitation)
 ## 🧭 How It Works
@@ -16,7 +16,7 @@ LIVE🔴LIVE🔴 🔗 Live Pitch Deck: **Pitch deck of the project : https://www
 ## QR CODE SCAN ##
 
 
-
+![sdg QRcode](https://github.com/user-attachments/assets/97ab47db-9f4c-405a-b283-057a03bf7610)
 
 
 
@@ -103,10 +103,21 @@ Additional planned features:
 flutter pub get
 flutter run
 
--------
- ## 🔗 Find Me on GitHub
-DEV-Bradly
+----
+## SAMPLE OF JPNG PROJECT  ##
+ ** DASHBOARD **
+ 
+ ![Dashbord sdg6](https://github.com/user-attachments/assets/c15d24b5-a389-4676-880e-086540f32648)     ## 
 
+ 
+FIND ME ON GITHUB
+
+https://github.com/DEV-Bradly
+
+ ## 🧾 License ##
+
+This project is open-source under the MIT License
+.
 
 ## Getting Started
 
